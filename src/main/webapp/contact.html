@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - IT Class Program</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f8f9fa;
+    }
+    .navbar {
+      background: #004080;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 600;
+    }
+    .contact-header {
+      background: linear-gradient(135deg, #007bff, #6610f2);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .contact-header h1 {
+      font-weight: 700;
+    }
+    .contact-section {
+      padding: 50px 20px;
+    }
+    .contact-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: 0.3s ease;
+    }
+    .contact-card:hover {
+      transform: translateY(-5px);
+    }
+    .form-control, .btn {
+      border-radius: 10px;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #007bff, #6610f2);
+      border: none;
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #6610f2, #007bff);
+    }
+    .map-container {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <!-- <div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>Get in touch with the IT Class Program Team</p>
+  </div> -->
+
+<!-- Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="home.html">StudentMS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="RetrieveCourse">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="loginform.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" onclick="showAlert()">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Contact Section -->
+  <div class="container contact-section">
+    <div class="row g-4">
+      <!-- Contact Form -->
+      <div class="col-lg-6">
+        <div class="contact-card">
+          <h3 class="mb-4"><i class="fa-solid fa-envelope"></i> Send us a Message</h3>
+          <form id="contactForm" action="contactServlet">
+            <div class="mb-3">
+              <label class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">From </label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" name="message" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contact Info & Map -->
+      <div class="col-lg-6">
+        <div class="contact-card mb-4">
+          <h3><i class="fa-solid fa-address-card"></i> Our Information</h3>
+          <p><i class="fa-solid fa-location-dot text-primary"></i> IT Building,Computer University Pyay, Myanmar</p>
+          <p><i class="fa-solid fa-phone text-success"></i> +95 953 994 604</p>
+          <p><i class="fa-solid fa-envelope text-danger"></i> itclass@university.edu</p>
+        </div>
+        <div class="map-container">
+          <!--  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.043637280137!2d96.158!3d16.798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c193f0!2sYangon%20University!5e0!3m2!1sen!2smm!4v1700000000" width="100%" height="250" style="border:0;" allowfullscreen loading="lazy"></iframe> -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3776.4441607838826!2d95.25298227372906!3d18.822908759872004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c79c9c7fdb5f23%3A0x6b86d31c6da81413!2sUniversity%20of%20Computer%20Studies%20(Pyay)!5e0!3m2!1sen!2sus!4v1756742544523!5m2!1sen!2sus" width=100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript for Form -->
+ <!-- <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("Thank you for contacting us! We will get back to you soon.");
+      this.reset();
+    }); -->
+  </script>
+</body>
+</html>

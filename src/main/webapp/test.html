@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+  <form action="RegisterServlet" method="post">
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Gender:
+    <select name="gender">
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+    <br><br>
+    Course:
+    <select name="course">
+      <option value="CS">Computer Science</option>
+      <option value="IT">Information Technology</option>
+      <option value="EE">Electrical Engineering</option>
+    </select>
+    <br><br>
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
